@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: poesvbot
+    env: python
+    buildCommand: ""
+    startCommand: "python poe_bot.py"
+    plan: free
